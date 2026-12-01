@@ -11,4 +11,4 @@ Contains the following controls:
 - [Page Container](display/page-container.md) 
 - [3D Viewer](display/3d-viewer.md)
 - [Ruler](display/ruler.md) 
-- [Html Viewer](display/html-viewer(saas).md) 
+- [Html Viewer](display/html-viewer.md) 
