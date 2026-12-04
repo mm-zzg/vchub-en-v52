@@ -42,7 +42,7 @@ Use a custom chart to display a bar chart that displays the production line's ca
     const myChart = await System.UI.findControl('CustomChart1')
     const tag = ['@Region:Production Capacity.Line1', '@Region:Production Capacity.Line2', '@Region:Production Capacity.Line3', '@Region:Production Capacity.Line4', '@Region:Production Capacity.Line5', '@Region:Production Capacity.Line6'];
     const tagValue = [0,0,0,0,0,0]
-    const option = {
+    const options = {
         xAxis: {
             type: 'category',
             data: ['Line1', 'Line2', 'Line3', 'Line4', 'Line5', 'Line6']
@@ -62,7 +62,7 @@ Use a custom chart to display a bar chart that displays the production line's ca
     System.Tag.subscribe(tag, (data => { 
         const index = tag.findIndex(res => res === data.Path)
         tagValue[index] = data.Value;
-        myChart.setOptions(option)
+        myChart.setOptions(options)
     }))
     ```
     ![alt text](54.png)
