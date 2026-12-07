@@ -48,8 +48,6 @@
 ![alt text](3.png)
 
 
-
-
 **Data-driven**
 
  VC Hub supports multiple data protocols, allowing you to easily connect on-site data to VC Hub. And we are also constantly increasing and expanding these data protocols to enable VC Hub to be applied to a wider range of fields.
