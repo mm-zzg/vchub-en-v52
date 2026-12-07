@@ -11,6 +11,6 @@ Click on **Node** -> **Node Settings** to configure the current node information
 | Server Language | The server-side language of the VC Hub program.  |
 | HTTP Port       | Default 8066, supports modification to configure the HTTP port for the web service.  |
 | HTTPS Port      | Default 10043, support modification, configure the HTTPS port of the web service.  |
-| HSTS     | HTTP Strict Transport Security forces browsers to connect over HTTPS only. Make sure a valid HTTPS certificate is configured before enabling it. |
+| HTTPS Redirect     | HTTPS Redirect means automatically redirecting HTTP requests to HTTPS. <br> A Web Server Certificate must be configured under Node > Certificate Management before enabling HTTPS Redirect. <br> For example:<br> User accesses: `http://example.com` <br> The server automatically redirects the request to: `https://example.com`|
 | Public Address  | Network address for the external network, mainly used for runtime page master-backup switchover.  |
 
