@@ -1,5 +1,11 @@
 # New in this Version
 
+!!! Warning
+    
+    Please note that upgrading from an earlier version to VC Hub 5.2.0 will cause the currently activated license to be lost. To avoid this issue, please skip version 5.2.0 and upgrade directly to a later version, such as 5.2.1 or above.
+
+    We sincerely apologize for any inconvenience this may cause and appreciate your understanding.
+
 ## AI Assistant
 
 VC Hub introduces an AI Assistant to simplify script development and visualization design, helping users create functional scripts and customized runtime pages with less manual effort.
@@ -13,7 +19,6 @@ In the HTML Viewer control, the AI Assistant can generate visually appealing run
 VC Hub now supports German in addition to the existing system languages. Users can select German as the system language to interact with the application in German.
 
 This enhancement provides a more localized user experience, improves accessibility for German-speaking users, and better accommodates language preferences in different regions.
-
 
 ## Enhanced WAGO Protocol Compatibility
 
