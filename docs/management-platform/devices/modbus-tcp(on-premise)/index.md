@@ -48,14 +48,14 @@ The Modbus TCP driver in VC Hub communicates data with devices (typically PLCs, 
 **Configuration Fields**
 
 | **Name**     | **Description**                                                                                                              |
-|----------------|------------------------------------------------------------------------------------------------------------------------------|
-| Name           | Name of the frame.                                                                                                           |
-| Slave Address  | Slave address of the frame.                                                                                                  |
-| Function       | The memory area of the frame.                                                                                                |
-| Start Address  | The start address of the frame.                                                                                              |
-| Ending Address | The end address of the frame.                                                                                                |
-| Data Encoding  | The data encoding method of the frame                                                                                        |
-| Frequency (ms) | The frequency of data acquisition in milliseconds. (Displayed only when the memory area is an input register, hold register) |
+|----------------|-------------------------------------------------------------|
+| Name           | Name of the frame.                                          |
+| Slave Address  | Slave address of the frame.                                 |
+| Function       | The memory area of the frame.                               |
+| Start Address  | The start address of the frame.                             |
+| Ending Address | The end address of the frame.                               |
+| Data Encoding  | The data encoding method of the frame (Displayed only when the memory area is an input register, hold register).     |
+| Frequency (ms) | The frequency of data acquisition in milliseconds.  |
 
 **Notes:**
 
