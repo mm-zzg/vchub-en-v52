@@ -4,10 +4,7 @@ VC Hub provides installation packages for the 64-bit Windows operating system.
 
 Recommended Systems for Installation:
 
-- Windows Server 2012 R2
-- Windows Server 2016
-- Windows Server 2019
-- Windows Server 2022
+- Windows Server 2019 or newer
 - Windows 10  (Not supported in Home Edition)
 - Windows 11  (Not supported in Home Edition)
 
