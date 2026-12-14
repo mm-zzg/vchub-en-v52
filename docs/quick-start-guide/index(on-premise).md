@@ -12,7 +12,7 @@ Supported Operating Systems
 
 - Linux (support for popular distributions, tested with Debian and Ubuntu)
 - Windows 10/11
-- Windows Server 2019/2022
+- Windows Server 2019 or newer
 
 Supported Browsers
 
@@ -53,10 +53,7 @@ The easiest way is to use a file transfer tool such as WinSCP or FileZilla.
 
 **Recommended Systems**
 
-- Windows Server 2012 R2
-- Windows Server 2016
-- Windows Server 2019
-- Windows Server 2022
+- Windows Server 2019 or newer
 - Windows 10 (Not supported in Home Edition)
 - Windows 11 (Not supported in Home Edition)
 
