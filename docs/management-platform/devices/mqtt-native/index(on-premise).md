@@ -74,7 +74,7 @@ Subject: Topic
 3. **NCMD** - Return Measurement Point Data
     **Topic:** wsV1.0/**{group_name}**/NCMD/**{node_name}**/**[{device_name}]**  
     **Permission:** Read  
-    Clients can subscribe to this Topic to receive data when they need and allow certain points to receive values from the system.
+    Devices can subscribe to this Topic to receive data when they need and allow certain points to receive values from the system.
 
 **Notes:**
 
@@ -97,7 +97,7 @@ payload Structure:
 | -Address      | Ulong    | Point address/alias           |
 | -DataType     | integer  | Point Data Type               |
 
-**Name** can be the name of the test point or the path of the test point. When you need to group and categorize the test points, you can follow the following format, such as: "Name": "first/second/testTag", you can attribute the testTag test points to the second directory, and the second directory to the first directory. At the same time, second is attributed to the first directory.
+**Name** can be the name of the tag or the path of the tag. When you need to group and categorize the tag, you can follow the following format, such as: "Name": "first/second/testTag", you can attribute the testTag to the second directory, and the second directory to the first directory. At the same time, second is attributed to the first directory.
 
 The **DataType** set is as follows
 
